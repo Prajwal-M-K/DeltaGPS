@@ -1,0 +1,6 @@
+run,best_val_mae,test_mae,checkpoint,per_epoch_csv
+1,0.107840647,0.097307563,results\deltagps_main_20260323_160313\run_1_best_model.pt,results\deltagps_main_20260323_160313\run_1_per_epoch.csv
+2,0.129962748,0.106186376,results\deltagps_main_20260323_160313\run_2_best_model.pt,results\deltagps_main_20260323_160313\run_2_per_epoch.csv
+3,0.127318438,0.101340029,results\deltagps_main_20260321_205530\run_1_best_model.pt,results\deltagps_main_20260321_205530\run_1_per_epoch.csv
+4,0.117313,0.09701,,
+mean,0.120608,0.100461,,
