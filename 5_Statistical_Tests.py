@@ -18,7 +18,7 @@ import numpy as np
 from scipy import stats
 
 # -- Raw test MAE from 4 seeded runs (seeds 42-45) ---------------------
-graphgps_test_mae = np.array([0.10747717, 0.10063953, 0.10145437, 0.10015348])
+graphgps_test_mae = np.array([0.10063953, 0.10747717 , 0.10145437, 0.10015348])
 deltagps_test_mae = np.array([0.09730756, 0.10618638, 0.10134003, 0.09701000])
 
 # -- Paired differences (positive = DeltaGPS is better) ----------------
